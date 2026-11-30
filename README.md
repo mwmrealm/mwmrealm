@@ -1,88 +1,117 @@
-<h1 align="center"> Hi 👋🏻, I'm Mohammed Waqas Madanoor </br> 
-</h1>
-<p align="center">I love creating new things ⚡</p>
-<p align="center">Turning imagination into reality 🚀</p>
+
+<h1 align="center">Mohammed Waqas Madanoor</h1>
+
 <p align="center">
-
-<p align="right">
-.. working on few more projects 😉 </p>
-
-
-## Tech Stack 💻
-#### Languages
-![Python](https://img.shields.io/badge/-Python-000?style=for-the-badge&logo=python)
-![Java](https://img.shields.io/badge/-Java-000?style=for-the-badge&logo=java)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=for-the-badge&logo=javascript)
-![C](https://img.shields.io/badge/c-000?style=for-the-badge&logo=c&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-000?style=for-the-badge&logo=css3)
-![HTML5](https://img.shields.io/badge/-HTML5-000?style=for-the-badge&logo=html5)
-![Markdown](https://img.shields.io/badge/-Markdown-000?style=for-the-badge&logo=markdown)
-![Lua](https://img.shields.io/badge/-Lua-000?style=for-the-badge&logo=lua)
-
-#### JS Framework/Library
-![Next JS](https://img.shields.io/badge/-NextJS-000?style=for-the-badge&logo=next.js)
-![React](https://img.shields.io/badge/-ReactJS-000?style=for-the-badge&logo=react)
-![Threejs](https://img.shields.io/badge/-ThreeJS-000?style=for-the-badge&logo=three.js)
-![Angular](https://img.shields.io/badge/-AngularJS-000?style=for-the-badge&logo=angular)
-![Svelte](https://img.shields.io/badge/-svelte-000?style=for-the-badge&logo=svelte&logoColor=orange)
-
-#### CSS Framework/Library/Pre-processors
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-000?style=for-the-badge&logo=tailwind-css)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-000?style=for-the-badge&logo=bootstrap)
-![MUI](https://img.shields.io/badge/-MUI-000?style=for-the-badge&logo=mui)
-![PostCSS](https://img.shields.io/badge/-PostCSS-000?style=for-the-badge&logo=postcss)
-![SASS](https://img.shields.io/badge/-SASS-000?style=for-the-badge&logo=sass)
-
-#### Design/Visual Tools
-![Figma](https://img.shields.io/badge/-Figma-000?style=for-the-badge&logo=figma)
-![Framer](https://img.shields.io/badge/-Framer-000?style=for-the-badge&logo=framer)
-![Adobe Lightroom](https://img.shields.io/badge/-Adobe%20Lightroom-000?style=for-the-badge&logo=adobe%20lightroom)
-![Canva](https://img.shields.io/badge/-Canva-000?style=for-the-badge&logo=canva)
-![Adobe After Effects](https://img.shields.io/badge/-Adobe%20After%20Effects-000?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-000?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
-
-#### Database/State
-![Firebase](https://img.shields.io/badge/-Firebase-000?style=for-the-badge&logo=firebase)
-![MongoDB](https://img.shields.io/badge/-MongoDB-000?style=for-the-badge&logo=mongodb)
-![MobX](https://img.shields.io/badge/-MobX-000?style=for-the-badge&logo=mobx)
-
-#### Backend
-![NodeJS](https://img.shields.io/badge/-NodeJS-000?style=for-the-badge&logo=node.js&logoColor=pink)
-![Express.js](https://img.shields.io/badge/-ExpressJS-000?style=for-the-badge&logo=express)
-![API](https://img.shields.io/badge/-API-000?style=for-the-badge&logo=fastapi)
-
-#### Web Hosting
-![Vercel](https://img.shields.io/badge/-Vercel-000?style=for-the-badge&logo=vercel)
-![Heroku](https://img.shields.io/badge/-Heroku-000?style=for-the-badge&logo=heroku)
-![Firebase](https://img.shields.io/badge/-Firebase-000?style=for-the-badge&logo=firebase)
-![GitHub Pages](https://img.shields.io/badge/-GitHub%20Pages-000?style=for-the-badge&logo=github)
-![Netlify](https://img.shields.io/badge/-Netlify-000?style=for-the-badge&logo=netlify)
-
-#### CI/CD
-![CircleCI](https://img.shields.io/badge/-circle%20ci-000?style=for-the-badge&logo=circleci)
-![GitHub Actions](https://img.shields.io/badge/-github%20actions-000?style=for-the-badge&logo=githubactions)
-![Jenkins](https://img.shields.io/badge/-jenkins-000?style=for-the-badge&logo=jenkins)
-
-#### Package Manager
-![NPM](https://img.shields.io/badge/-NPM-000?style=for-the-badge&logo=npm)
-![Yarn](https://img.shields.io/badge/-yarn-000?style=for-the-badge&logo=yarn)
-
-#### Version Control
-![Git](https://img.shields.io/badge/-Git-000?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-000?style=for-the-badge&logo=github)
-
-
-
-<!--
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mwmrealm/mwmrealm/output/github-snake-dark.svg" alt="GitHub Snake" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=20&pause=2000&color=555555&center=true&vCenter=true&width=650&lines=Software+Developer;Full-Stack+%26+Mobile+Developer;AI+Enthusiast;Building+Digital+Experiences" alt="Developer Introduction"/>
 </p>
 
-### Thanks for Visiting my GitHub Profile!
+<p align="center">
+  <b>Engineering ideas into meaningful digital products.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mwmrealm">
+    <img src="https://skillicons.dev/icons?i=github" width="20" height="20" align="center" alt="GitHub"/>
+    <b> GitHub</b>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mohammed-waqas-madanoor">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="20" height="20" align="center" alt="LinkedIn"/>
+    <b> LinkedIn</b>
+  </a>
+</p>
 
 ---
+
+## PROFILE
+
+Software developer focused on building responsive web applications, cross-platform mobile experiences, and AI-powered solutions.
+
+I enjoy working across the entire development lifecycle, from interface design and frontend engineering to backend architecture, database management, and deployment.
+
+Currently exploring emerging technologies, improving my engineering skills, and transforming ideas into practical digital products.
+
+---
+
+## TECHNOLOGIES
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,java,dart,html,css&perline=6" alt="Programming Languages"/>
+</p>
+
+### Frontend & Mobile Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,react,nextjs,angular,threejs&perline=5" alt="Frontend and Mobile Technologies"/>
+</p>
+
+### Backend & APIs
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express&perline=4" alt="Backend Technologies"/>
+</p>
+
+### Databases & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,supabase,vercel&perline=5" alt="Databases and Infrastructure"/>
+</p>
+
+### Development Environments
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,pycharm&perline=4" alt="Development Environments"/>
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,figma,npm&perline=4" alt="Development Tools"/>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva"/>
+</p>
+
+### Additional Technologies
+
+- Leaflet
+- Progressive Web Applications (PWA)
+- GitHub Actions
+- scikit-learn
+- Gemini API
+
+---
+
+## GITHUB ANALYTICS
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mwmrealm&layout=compact&theme=default&hide_border=true&title_color=222222&text_color=555555" alt="Most Used Languages"/>
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=mwmrealm&theme=default&hide_border=true&ring=555555&fire=555555&currStreakLabel=333333" alt="GitHub Contribution Streak"/>
+</p>
+
+---
+
+## CONTRIBUTION ACTIVITY
+
+<p align="center">
+  <img width="95%" src="https://raw.githubusercontent.com/mwmrealm/mwmrealm/output/github-snake.svg" alt="GitHub Contribution Activity"/>
+</p>
+
+---
+
+<p align="center">
+  <b>Open to collaboration, innovative ideas, and challenging projects.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mwmrealm">GitHub</a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/mohammed-waqas-madanoor">LinkedIn</a>
+</p>
+
+<p align="center">
+  <sub>Designed with simplicity. Built with purpose.</sub>
+</p>
